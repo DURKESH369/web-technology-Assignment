@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Student Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="welcome">
+    <h2 id="welcomeMessage"></h2>
+  </section>
+
+  <section id="profile" class="card">
+    <h2>Student Profile</h2>
+
+    <p><strong>Name:</strong> Durkesh A</p>
+    <p><strong>College:</strong> K.S.Rangasamy College of Technology</p>
+    <p><strong>Department:</strong> MCA</p>
+    <p><strong>Interest:</strong> IoT</p>
+  </section>
+
+  <section id="skills" class="card">
+    <h2>Skills</h2>
+
+    <ul id="skillList"></ul>
+
+    <button onclick="showSkills()">Show Skills</button>
+  </section>
+
+  <section id="projects" class="card">
+    <h2>Project Details</h2>
+
+    <table>
+      <tr>
+        <th>Project Name</th>
+        <th>Technology</th>
+        <th>Status</th>
+      </tr>
+
+      <tr>
+        <td>Smart Irrigation System</td>
+        <td>ESP32, IoT, Sensors</td>
+        <td>Completed</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>Contact Form</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Enter Name" />
+      <input type="email" id="email" placeholder="Enter Email" />
+      <input type="text" id="phone" placeholder="Enter Phone Number" />
+
+      <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="result"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Durkesh A | Student Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

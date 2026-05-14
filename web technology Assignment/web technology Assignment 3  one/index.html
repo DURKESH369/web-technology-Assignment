@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Durkesh A - Student Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Internal CSS -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        
+        <h1>Durkesh A</h1>
+
+        <p>MCA Student</p>
+
+        <p>K.S.Rangasamy College of Technology</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Profile Section -->
+    <section id="profile">
+        <h2>Student Profile</h2>
+
+        <p><strong>Name:</strong> Durkesh A</p>
+
+        <p><strong>Department:</strong> MCA</p>
+
+        <p><strong>College:</strong> K.S.Rangasamy College of Technology</p>
+
+        <p>
+            I am interested in
+            <span style="color: green; font-weight: bold;">
+                IoT (Internet of Things)
+            </span>
+            and web development.
+        </p>
+
+        <p>
+            Visit:
+            <a href="https://github.com/" target="_blank">
+                GitHub
+            </a>
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>IoT Basics</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Mini Project Details</h2>
+
+        <table>
+            <tr>
+                <th>Project Name</th>
+                <th>Technology</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>Smart Irrigation System</td>
+                <td>IoT, Arduino, Sensors</td>
+                <td>2026</td>
+            </tr>
+
+            <tr>
+                <td>Student Portfolio Website</td>
+                <td>HTML, CSS, JavaScript</td>
+                <td>2026</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            />
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            />
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Enter your message"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Durkesh A | MCA | K.S.Rangasamy College of Technology
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>
